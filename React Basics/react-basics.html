@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>React Basics</title>
+  </head>
+  <body>
+    <div class="js-container"></div>
+    <div class="second-container"></div>
+
+    <script src="https://unpkg.com/supersimpledev/react.js"></script>
+    <script src="https://unpkg.com/supersimpledev/react-dom.js"></script>
+
+    <script src="https://unpkg.com/supersimpledev/babel.js"></script>
+    <script type="text/babel"> //text/babel is translation of JSX to JS
+    
+        const button = <button>HTML IN JS</button>; //Using JSX
+
+        const paragraph = <p>This is some text in JSX!!!</p>
+
+        const div = (
+            <div>
+                <h1>Creating diff elements !!!!</h1>
+                <p>Yes, this is {2 + 2}</p>
+            </div>
+        );                 
+
+        const container = document.querySelector('.js-container');
+        ReactDOM.createRoot(container).render('Welcome to SuperSimpleDev React Course');
+        const som = document.querySelector('.second-container')
+        ReactDOM.createRoot(som).render(div)
+    </script>
+
+    <script src="react-basics.js"></script>
+  </body>
+</html>

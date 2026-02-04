@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Example 1</title>
+  </head>
+  <body>
+    <div class="js-container"></div>
+    <div class="second-container"></div>
+
+    <script src="https://unpkg.com/supersimpledev/react.js"></script>
+    <script src="https://unpkg.com/supersimpledev/react-dom.js"></script>
+
+    <script src="https://unpkg.com/supersimpledev/babel.js"></script>
+    <script type="text/babel"> //text/babel is translation of JSX to JS
+    
+        const button = <button>Good job!</button>; //Using JSX
+
+        const div = (
+            <div>
+                <h1>Shopping website</h1>
+                <p>Cotton socks</p>
+                <p>Price: $10</p>
+
+                <p>T-shirt</p>
+                <p>Price: $8</p>
+                <button>Add to Cart</button>
+
+                <p>Total for 1 pack of socks and 2 T-shirts: {10 + 2*8}</p>
+            </div>
+        );                 
+
+        const container = document.querySelector('.js-container');
+        ReactDOM.createRoot(container).render(button);
+        const som = document.querySelector('.second-container')
+        ReactDOM.createRoot(som).render(div)
+    </script>
+
+    <script src="react-basics.js"></script>
+  </body>
+</html>
